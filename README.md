@@ -1,4 +1,4 @@
-[![](./media/banner-friendly-transparent.png)](https://zyrouge.is-a.dev/)
+[![](./media/banner-friendly-transparent.png)](https://zyrouge.me/)
 
 <p align="center">
 I am a Software Developer with a passion for open-source.<br>
@@ -7,7 +7,7 @@ Other than that, I like philosophy, anime and music.
 
 <br>
 
-[![](./media/divider.png)](https://zyrouge.is-a.dev/)
+[![](./media/divider.png)](https://zyrouge.me/)
 
 ## 👨‍💻 Languages & Tools
 
@@ -19,7 +19,7 @@ Other than that, I like philosophy, anime and music.
 ![Kotlin](https://img.shields.io/static/v1?style=flat-square&label=&message=Kotlin&color=0a0a0a&logo=kotlin&logoColor=d946ef)
 ![Java](https://img.shields.io/static/v1?style=flat-square&label=&message=Java&color=0a0a0a&logo=openjdk&logoColor=d946ef)
 ![HTML](https://img.shields.io/static/v1?style=flat-square&label=&message=HTML&color=0a0a0a&logo=html5&logoColor=d946ef)
-![CSS](https://img.shields.io/static/v1?style=flat-square&label=&message=CSS&color=0a0a0a&logo=css3&logoColor=d946ef)
+![CSS](https://img.shields.io/static/v1?style=flat-square&label=&message=CSS&color=0a0a0a&logo=css&logoColor=d946ef)
 ![Bash](https://img.shields.io/static/v1?style=flat-square&label=&message=Bash&color=0a0a0a&logo=gnu-bash&logoColor=d946ef)
 
 ![Flutter](https://img.shields.io/static/v1?style=flat-square&label=&message=Flutter&color=0a0a0a&logo=flutter&logoColor=d946ef)
@@ -27,16 +27,18 @@ Other than that, I like philosophy, anime and music.
 ![Electron](https://img.shields.io/static/v1?style=flat-square&label=&message=Electron&color=0a0a0a&logo=electron&logoColor=d946ef)
 ![Vue](https://img.shields.io/static/v1?style=flat-square&label=&message=Vue&color=0a0a0a&logo=vuedotjs&logoColor=d946ef)
 ![Tailwind CSS](https://img.shields.io/static/v1?style=flat-square&label=&message=Tailwind%20CSS&color=0a0a0a&logo=tailwindcss&logoColor=d946ef)
-![MongoDB](https://img.shields.io/static/v1?style=flat-square&label=&message=MongoDB&color=0a0a0a&logo=mongodb&logoColor=d946ef)
-![SQL](https://img.shields.io/static/v1?style=flat-square&label=&message=SQL&color=0a0a0a&logo=sqlite&logoColor=d946ef)
+![PostgreSQL](https://img.shields.io/static/v1?style=flat-square&label=&message=PostgreSQL&color=0a0a0a&logo=postgresql&logoColor=d946ef)
+![SQLite](https://img.shields.io/static/v1?style=flat-square&label=&message=SQLite&color=0a0a0a&logo=sqlite&logoColor=d946ef)
 
 ![Windows](https://img.shields.io/static/v1?style=flat-square&label=&message=Windows&color=0a0a0a&logo=windows&logoColor=d946ef)
 ![Linux](https://img.shields.io/static/v1?style=flat-square&label=&message=Linux&color=0a0a0a&logo=linux&logoColor=d946ef)
 ![Git](https://img.shields.io/static/v1?style=flat-square&label=&message=Git&color=0a0a0a&logo=git&logoColor=d946ef)
 ![VS Code](https://img.shields.io/static/v1?style=flat-square&label=&message=VS%20Code&color=0a0a0a&logo=visualstudiocode&logoColor=d946ef)
+![IntelliJ IDEA](https://img.shields.io/static/v1?style=flat-square&label=&message=IntelliJ%20IDEA&color=0a0a0a&logo=intellijidea&logoColor=d946ef)
 ![Android Studio](https://img.shields.io/static/v1?style=flat-square&label=&message=Android%20Studio&color=0a0a0a&logo=android-studio&logoColor=d946ef)
 ![Figma](https://img.shields.io/static/v1?style=flat-square&label=&message=Figma&color=0a0a0a&logo=figma&logoColor=d946ef)
 ![Podman](https://img.shields.io/static/v1?style=flat-square&label=&message=Podman&color=0a0a0a&logo=podman&logoColor=d946ef)
+![DBeaver](https://img.shields.io/static/v1?style=flat-square&label=&message=DBeaver&color=0a0a0a&logo=dbeaver&logoColor=d946ef)
 
 <br>
 
