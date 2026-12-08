@@ -29,9 +29,8 @@ Other than that, I like philosophy, anime and music.
 ![Tailwind CSS](https://img.shields.io/static/v1?style=flat-square&label=&message=Tailwind%20CSS&color=0a0a0a&logo=tailwindcss&logoColor=d946ef)
 ![PostgreSQL](https://img.shields.io/static/v1?style=flat-square&label=&message=PostgreSQL&color=0a0a0a&logo=postgresql&logoColor=d946ef)
 ![SQLite](https://img.shields.io/static/v1?style=flat-square&label=&message=SQLite&color=0a0a0a&logo=sqlite&logoColor=d946ef)
+![Redis](https://img.shields.io/static/v1?style=flat-square&label=&message=Redis&color=0a0a0a&logo=redis&logoColor=d946ef)
 
-![Windows](https://img.shields.io/static/v1?style=flat-square&label=&message=Windows&color=0a0a0a&logo=windows&logoColor=d946ef)
-![Linux](https://img.shields.io/static/v1?style=flat-square&label=&message=Linux&color=0a0a0a&logo=linux&logoColor=d946ef)
 ![Git](https://img.shields.io/static/v1?style=flat-square&label=&message=Git&color=0a0a0a&logo=git&logoColor=d946ef)
 ![VS Code](https://img.shields.io/static/v1?style=flat-square&label=&message=VS%20Code&color=0a0a0a&logo=visualstudiocode&logoColor=d946ef)
 ![IntelliJ IDEA](https://img.shields.io/static/v1?style=flat-square&label=&message=IntelliJ%20IDEA&color=0a0a0a&logo=intellijidea&logoColor=d946ef)
@@ -39,6 +38,9 @@ Other than that, I like philosophy, anime and music.
 ![Figma](https://img.shields.io/static/v1?style=flat-square&label=&message=Figma&color=0a0a0a&logo=figma&logoColor=d946ef)
 ![Podman](https://img.shields.io/static/v1?style=flat-square&label=&message=Podman&color=0a0a0a&logo=podman&logoColor=d946ef)
 ![DBeaver](https://img.shields.io/static/v1?style=flat-square&label=&message=DBeaver&color=0a0a0a&logo=dbeaver&logoColor=d946ef)
+![GitHub Actions](https://img.shields.io/static/v1?style=flat-square&label=&message=GitHub%20Actions&color=0a0a0a&logo=github&logoColor=d946ef)
+![Windows](https://img.shields.io/static/v1?style=flat-square&label=&message=Windows&color=0a0a0a&logo=windows&logoColor=d946ef)
+![Linux](https://img.shields.io/static/v1?style=flat-square&label=&message=Linux&color=0a0a0a&logo=linux&logoColor=d946ef)
 
 <br>
 
